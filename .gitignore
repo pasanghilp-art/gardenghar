@@ -2,3 +2,4 @@ node_modules
 dist
 Image-Compresser
 config.bat
+.env*
